@@ -1,0 +1,347 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-size: cover;
+}
+
+/* --------------------skye,birds and house */
+.absolute{
+    position: absolute;
+}
+
+#bird1{
+    margin-left: 1100px;
+}
+
+#bird2{
+    margin-left: 490px;
+}
+
+
+#house{
+    top: 25px;
+}
+
+#road{
+    top: 310px;
+}
+
+#light1{
+    top: 380px;
+    margin-left: 100px;
+    margin-right: 50px;
+}
+
+#light2{
+    top: 380px;
+    margin-left: 300px;
+    margin-right: 50px;
+}
+
+#light3{
+    top: 380px;
+    margin-left: 500px;
+    margin-right: 300px;
+}
+
+#sign{
+    top: 350px;
+    margin-left: 600px;
+    margin-right: 30px;
+}
+
+#light4{
+    top: 380px;
+    margin-left: 900px;
+}
+
+#light5{
+    top: 380px;
+    margin-left: 1200px;
+}
+
+
+
+#road2{
+    top: 540px;
+}
+
+
+
+
+#plane{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: plane;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes plane {
+    from{transform: translate(1500px, 0);
+
+    }
+
+    to{transform: translate(-700px, 0);
+
+    }
+    
+}
+
+
+
+#helicop{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: helicop;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes helicop {
+    from{transform: translate(1300px, 0);
+
+    }
+
+    to{transform: translate(-300px, 0);
+
+    }
+    
+}
+
+
+
+#car1{
+    margin-top: 250px;
+    margin-left: 500px;
+}
+
+#car2{
+    margin-top: 350px;
+    margin-right: 100px;
+}
+
+#car3{
+    margin-top: 270px;
+}
+
+#car1{
+    margin-top: 250px;
+}
+
+#car1{
+    margin-top: 250px;
+}
+
+#car1{
+    margin-top: 250px;
+}
+
+
+
+#car1{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: car1;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+}
+
+@keyframes car1 {
+    from{transform: translate(1000px, 0);
+
+    }
+
+    to{transform: translate(-500px, 0);
+
+    }
+}
+
+
+
+#car2{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: car2;
+    animation-duration: 4s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+}
+
+@keyframes car2 {
+    from{transform: translate(1700px, 0);
+
+    }
+
+    to{transform: translate(-300px, 0);
+
+    }
+    
+}
+
+#car3{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: car3;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes car3 {
+    from{transform: translate(1700px, 0);
+
+    }
+
+    to{transform: translate(-300px, 0);
+
+    }
+    
+}
+
+
+
+#man{
+    margin-top: 210px;
+}
+
+#man2{
+    margin-top: 210px;
+}
+
+
+#man{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: man;
+    animation-duration:12s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+}
+
+@keyframes man {
+    from{transform: translate(1500px, 0);
+
+    }
+
+    to{transform: translate(-300px, 0);
+
+    }
+    
+}
+
+#man2{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: man2;
+    animation-duration: 12s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes man2 {
+    from{transform: translate(-300, 0);
+
+    }
+
+    to{transform: translate(1700px, 0);
+
+    }
+    
+}
+
+
+
+
+#car4{
+    margin-top: 530px;
+}
+
+#car5{
+    margin-top: 590px;
+    z-index: 3;
+}
+
+#car6{
+    margin-top: 550px;
+    z-index: 1
+}
+
+#car7{
+    margin-top: 540px;
+    z-index: 2;
+}
+
+
+#car4{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: car4;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+}
+
+@keyframes car4 {
+    from{transform: translate(-700px, 0);
+
+    }
+
+    to{transform: translate(1600px, 0);
+
+    }
+    
+}
+
+#car5{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: car5;
+    animation-duration: 6s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+}
+
+@keyframes car5 {
+    from{transform: translate(-300px, 0);
+
+    }
+
+    to{transform: translate(1500px, 0);
+
+    }
+    
+}
+
+#car6{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: car6;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+}
+
+@keyframes car6 {
+    from{transform: translate(-300px, 0);
+
+    }
+
+    to{transform: translate(1700px, 0);
+
+    }
+    
+}
+
+#car7{
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: car7;
+    animation-duration: 4s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: infinite;
+}
+
+@keyframes car7 {
+    from{transform: translate(-300px, 0);
+
+    }
+
+    to{transform: translate(1700px, 0);
+
+    }
+    
+}
